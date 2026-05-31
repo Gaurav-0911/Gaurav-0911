@@ -67,7 +67,7 @@ Android-based secure messaging application using **Java & Firebase**.
 
 ## 📫 Connect With Me
 
-📧 Email: kumargaurav09@gmail.com
+📧 Email: kgaurav1109@gmail.com
 
 🔗 LinkedIn:
 www.linkedin.com/in/kumar-gaurav854106/
